@@ -1,13 +1,34 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import HeroSection from "@/components/HeroSection";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import AboutSection from "@/components/AboutSection";
+import ModulesSection from "@/components/ModulesSection";
+import WhoIsForSection from "@/components/WhoIsForSection";
+import MentorsSection from "@/components/MentorsSection";
+import WhatYouGetSection from "@/components/WhatYouGetSection";
+import ToppersSection from "@/components/ToppersSection";
+import PromiseSection from "@/components/PromiseSection";
+import ComparisonSection from "@/components/ComparisonSection";
+import PricingSection from "@/components/PricingSection";
+import FAQSection from "@/components/FAQSection";
+import StickyFooter from "@/components/StickyFooter";
 
 const Index = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">Welcome to Your Blank App</h1>
-        <p className="text-xl text-muted-foreground">Start building your amazing project here!</p>
-      </div>
-    </div>
+    <main className="min-h-screen pb-24">
+      <HeroSection />
+      <TestimonialsSection />
+      <AboutSection />
+      <ModulesSection />
+      <WhoIsForSection />
+      <MentorsSection />
+      <WhatYouGetSection />
+      <ToppersSection />
+      <PromiseSection />
+      <ComparisonSection />
+      <PricingSection />
+      <FAQSection />
+      <StickyFooter />
+    </main>
   );
 };
 
